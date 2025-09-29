@@ -13,6 +13,7 @@ public class Main {
      ServerSocket serverSocket = null;
      Socket clientSocket = null;
      int port = 9092;
+     
      try {
        serverSocket = new ServerSocket(port);
        byte[] header =new byte[]{0,0,0,0,0,0,0,7};
